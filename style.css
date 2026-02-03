@@ -1,0 +1,10 @@
+.calculator{
+    width:300px;
+}
+#display{
+    height:60px;
+    font-size:1.6rem;
+}
+.title{
+    font-family: 'Times New Roman', Times, serif;
+}
